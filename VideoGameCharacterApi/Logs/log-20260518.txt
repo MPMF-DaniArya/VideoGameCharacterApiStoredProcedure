@@ -1,0 +1,238 @@
+2026-05-18 09:19:50.324 +07:00 [INF] User profile is available. Using 'C:\Users\dani.arya\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-18 09:19:50.856 +07:00 [INF] Now listening on: https://localhost:7100
+2026-05-18 09:19:50.859 +07:00 [INF] Now listening on: http://localhost:5293
+2026-05-18 09:19:50.944 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-18 09:19:50.946 +07:00 [INF] Hosting environment: Development
+2026-05-18 09:19:50.948 +07:00 [INF] Content root path: C:\Code_Program\Pribadi\Backend\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi
+2026-05-18 09:20:16.470 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/logout - null 0
+2026-05-18 09:20:16.834 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '13/05/2026 03:24:08', Current time (UTC): '18/05/2026 02:20:16'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-05-18 09:20:16.872 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '13/05/2026 03:24:08', Current time (UTC): '18/05/2026 02:20:16'.
+2026-05-18 09:20:16.879 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/UserAuth/logout - 404 0 null 415.2265ms
+2026-05-18 09:20:16.888 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: POST https://localhost:7100/UserAuth/logout, Response status code: 404
+2026-05-18 09:20:34.369 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/login - application/json 71
+2026-05-18 09:20:34.376 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 09:20:34.413 +07:00 [INF] Route matched with {action = "Login", controller = "UserAuth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(VideoGameCharacterApi.Dtos.CreateLoginRequest) on controller VideoGameCharacterApi.Controllers.UserAuthController (VideoGameCharacterApi).
+2026-05-18 09:20:35.362 +07:00 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-18 09:20:35.381 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi) in 955.7738ms
+2026-05-18 09:20:35.385 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 09:20:35.392 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/UserAuth/login - 401 null application/json; charset=utf-8 1023.0496ms
+2026-05-18 09:20:41.960 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/login - application/json 69
+2026-05-18 09:20:41.968 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 09:20:41.970 +07:00 [INF] Route matched with {action = "Login", controller = "UserAuth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(VideoGameCharacterApi.Dtos.CreateLoginRequest) on controller VideoGameCharacterApi.Controllers.UserAuthController (VideoGameCharacterApi).
+2026-05-18 09:20:42.184 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.AuthResponse'.
+2026-05-18 09:20:42.189 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi) in 216.562ms
+2026-05-18 09:20:42.192 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 09:20:42.193 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/UserAuth/login - 200 null application/json; charset=utf-8 233.378ms
+2026-05-18 09:20:56.363 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/logout - null 0
+2026-05-18 09:20:56.383 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/UserAuth/logout - 404 0 null 19.7977ms
+2026-05-18 09:20:56.388 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: POST https://localhost:7100/UserAuth/logout, Response status code: 404
+2026-05-18 09:21:44.615 +07:00 [INF] User profile is available. Using 'C:\Users\dani.arya\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-18 09:21:44.957 +07:00 [INF] Now listening on: https://localhost:7100
+2026-05-18 09:21:44.960 +07:00 [INF] Now listening on: http://localhost:5293
+2026-05-18 09:21:45.007 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-18 09:21:45.011 +07:00 [INF] Hosting environment: Development
+2026-05-18 09:21:45.013 +07:00 [INF] Content root path: C:\Code_Program\Pribadi\Backend\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi
+2026-05-18 09:21:49.555 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/logout - null 0
+2026-05-18 09:21:49.825 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Logout (VideoGameCharacterApi)'
+2026-05-18 09:21:49.861 +07:00 [INF] Route matched with {action = "Logout", controller = "UserAuth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Logout() on controller VideoGameCharacterApi.Controllers.UserAuthController (VideoGameCharacterApi).
+2026-05-18 09:21:50.727 +07:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-18 09:21:50.744 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.UserAuthController.Logout (VideoGameCharacterApi) in 873.7171ms
+2026-05-18 09:21:50.749 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Logout (VideoGameCharacterApi)'
+2026-05-18 09:21:50.758 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/UserAuth/logout - 200 null application/json; charset=utf-8 1209.3647ms
+2026-05-18 10:12:23.702 +07:00 [INF] User profile is available. Using 'C:\Users\dani.arya\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-18 10:12:24.175 +07:00 [INF] Now listening on: https://localhost:7100
+2026-05-18 10:12:24.178 +07:00 [INF] Now listening on: http://localhost:5293
+2026-05-18 10:12:24.259 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-18 10:12:24.261 +07:00 [INF] Hosting environment: Development
+2026-05-18 10:12:24.263 +07:00 [INF] Content root path: C:\Code_Program\Pribadi\Backend\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi
+2026-05-18 10:12:51.038 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7100/profile - null null
+2026-05-18 10:12:51.388 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '18/05/2026 02:50:42', Current time (UTC): '18/05/2026 03:12:51'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-05-18 10:12:51.447 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '18/05/2026 02:50:42', Current time (UTC): '18/05/2026 03:12:51'.
+2026-05-18 10:12:51.460 +07:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-18 10:12:51.477 +07:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-18 10:12:51.488 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7100/profile - 401 0 null 457.3104ms
+2026-05-18 10:13:04.964 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/login - application/json 69
+2026-05-18 10:13:04.983 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 10:13:05.028 +07:00 [INF] Route matched with {action = "Login", controller = "UserAuth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(VideoGameCharacterApi.Dtos.CreateLoginRequest) on controller VideoGameCharacterApi.Controllers.UserAuthController (VideoGameCharacterApi).
+2026-05-18 10:14:08.778 +07:00 [INF] User profile is available. Using 'C:\Users\dani.arya\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-18 10:14:09.094 +07:00 [INF] Now listening on: https://localhost:7100
+2026-05-18 10:14:09.095 +07:00 [INF] Now listening on: http://localhost:5293
+2026-05-18 10:14:09.140 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-18 10:14:09.143 +07:00 [INF] Hosting environment: Development
+2026-05-18 10:14:09.145 +07:00 [INF] Content root path: C:\Code_Program\Pribadi\Backend\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi
+2026-05-18 10:14:19.992 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/login - application/json 69
+2026-05-18 10:14:20.158 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 10:14:20.195 +07:00 [INF] Route matched with {action = "Login", controller = "UserAuth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(VideoGameCharacterApi.Dtos.CreateLoginRequest) on controller VideoGameCharacterApi.Controllers.UserAuthController (VideoGameCharacterApi).
+2026-05-18 10:15:54.167 +07:00 [INF] User profile is available. Using 'C:\Users\dani.arya\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-18 10:15:54.497 +07:00 [INF] Now listening on: https://localhost:7100
+2026-05-18 10:15:54.500 +07:00 [INF] Now listening on: http://localhost:5293
+2026-05-18 10:15:54.547 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-18 10:15:54.550 +07:00 [INF] Hosting environment: Development
+2026-05-18 10:15:54.552 +07:00 [INF] Content root path: C:\Code_Program\Pribadi\Backend\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi
+2026-05-18 10:15:59.125 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/login - application/json 69
+2026-05-18 10:15:59.332 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 10:15:59.367 +07:00 [INF] Route matched with {action = "Login", controller = "UserAuth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(VideoGameCharacterApi.Dtos.CreateLoginRequest) on controller VideoGameCharacterApi.Controllers.UserAuthController (VideoGameCharacterApi).
+2026-05-18 10:16:00.121 +07:00 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-18 10:16:00.140 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi) in 759.7824ms
+2026-05-18 10:16:00.145 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 10:16:00.154 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/UserAuth/login - 401 null application/json; charset=utf-8 1037.9327ms
+2026-05-18 10:16:47.216 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/login - application/json 67
+2026-05-18 10:16:47.226 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 10:16:47.233 +07:00 [INF] Route matched with {action = "Login", controller = "UserAuth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(VideoGameCharacterApi.Dtos.CreateLoginRequest) on controller VideoGameCharacterApi.Controllers.UserAuthController (VideoGameCharacterApi).
+2026-05-18 10:16:47.258 +07:00 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-18 10:16:47.262 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi) in 25.0299ms
+2026-05-18 10:16:47.264 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 10:16:47.266 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/UserAuth/login - 401 null application/json; charset=utf-8 49.3856ms
+2026-05-18 10:17:22.266 +07:00 [INF] User profile is available. Using 'C:\Users\dani.arya\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-18 10:17:22.565 +07:00 [INF] Now listening on: https://localhost:7100
+2026-05-18 10:17:22.567 +07:00 [INF] Now listening on: http://localhost:5293
+2026-05-18 10:17:22.611 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-18 10:17:22.614 +07:00 [INF] Hosting environment: Development
+2026-05-18 10:17:22.616 +07:00 [INF] Content root path: C:\Code_Program\Pribadi\Backend\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi
+2026-05-18 10:17:27.517 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/login - application/json 67
+2026-05-18 10:17:27.736 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 10:17:27.785 +07:00 [INF] Route matched with {action = "Login", controller = "UserAuth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(VideoGameCharacterApi.Dtos.CreateLoginRequest) on controller VideoGameCharacterApi.Controllers.UserAuthController (VideoGameCharacterApi).
+2026-05-18 10:22:46.717 +07:00 [INF] User profile is available. Using 'C:\Users\dani.arya\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-18 10:22:47.104 +07:00 [INF] Now listening on: https://localhost:7100
+2026-05-18 10:22:47.106 +07:00 [INF] Now listening on: http://localhost:5293
+2026-05-18 10:22:47.155 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-18 10:22:47.157 +07:00 [INF] Hosting environment: Development
+2026-05-18 10:22:47.158 +07:00 [INF] Content root path: C:\Code_Program\Pribadi\Backend\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi
+2026-05-18 10:22:58.231 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/login - application/json 69
+2026-05-18 10:22:58.428 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 10:22:58.477 +07:00 [INF] Route matched with {action = "Login", controller = "UserAuth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(VideoGameCharacterApi.Dtos.CreateLoginRequest) on controller VideoGameCharacterApi.Controllers.UserAuthController (VideoGameCharacterApi).
+2026-05-18 10:22:59.447 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.AuthResponse'.
+2026-05-18 10:22:59.459 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi) in 974.2887ms
+2026-05-18 10:22:59.463 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 10:22:59.472 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/UserAuth/login - 200 null application/json; charset=utf-8 1252.7113ms
+2026-05-18 10:23:11.735 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7100/profile - null null
+2026-05-18 10:23:11.811 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserProfileController.GetMyProfile (VideoGameCharacterApi)'
+2026-05-18 10:23:11.823 +07:00 [INF] Route matched with {action = "GetMyProfile", controller = "UserProfile"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyProfile() on controller VideoGameCharacterApi.Controllers.UserProfileController (VideoGameCharacterApi).
+2026-05-18 10:23:11.931 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.UserProfileResponse'.
+2026-05-18 10:23:11.950 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.UserProfileController.GetMyProfile (VideoGameCharacterApi) in 124.1367ms
+2026-05-18 10:23:11.955 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.UserProfileController.GetMyProfile (VideoGameCharacterApi)'
+2026-05-18 10:23:11.957 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7100/profile - 200 null application/json; charset=utf-8 222.2003ms
+2026-05-18 10:59:16.499 +07:00 [INF] User profile is available. Using 'C:\Users\dani.arya\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-18 10:59:16.700 +07:00 [INF] Now listening on: https://localhost:7100
+2026-05-18 10:59:16.702 +07:00 [INF] Now listening on: http://localhost:5293
+2026-05-18 10:59:16.737 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-18 10:59:16.739 +07:00 [INF] Hosting environment: Development
+2026-05-18 10:59:16.741 +07:00 [INF] Content root path: C:\Code_Program\Pribadi\Backend\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi
+2026-05-18 10:59:25.855 +07:00 [INF] User profile is available. Using 'C:\Users\dani.arya\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-18 10:59:26.170 +07:00 [INF] Now listening on: https://localhost:7100
+2026-05-18 10:59:26.172 +07:00 [INF] Now listening on: http://localhost:5293
+2026-05-18 10:59:26.217 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-18 10:59:26.220 +07:00 [INF] Hosting environment: Development
+2026-05-18 10:59:26.222 +07:00 [INF] Content root path: C:\Code_Program\Pribadi\Backend\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi
+2026-05-18 10:59:47.550 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/login - application/json 69
+2026-05-18 10:59:47.755 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 10:59:47.796 +07:00 [INF] Route matched with {action = "Login", controller = "UserAuth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(VideoGameCharacterApi.Dtos.CreateLoginRequest) on controller VideoGameCharacterApi.Controllers.UserAuthController (VideoGameCharacterApi).
+2026-05-18 10:59:48.718 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.AuthResponse'.
+2026-05-18 10:59:48.735 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi) in 929.6192ms
+2026-05-18 10:59:48.738 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 10:59:48.747 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/UserAuth/login - 200 null application/json; charset=utf-8 1205.5057ms
+2026-05-18 10:59:55.075 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/login - application/json 67
+2026-05-18 10:59:55.083 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 10:59:55.084 +07:00 [INF] Route matched with {action = "Login", controller = "UserAuth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(VideoGameCharacterApi.Dtos.CreateLoginRequest) on controller VideoGameCharacterApi.Controllers.UserAuthController (VideoGameCharacterApi).
+2026-05-18 10:59:55.183 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.AuthResponse'.
+2026-05-18 10:59:55.187 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi) in 100.2662ms
+2026-05-18 10:59:55.191 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 10:59:55.192 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/UserAuth/login - 200 null application/json; charset=utf-8 117.468ms
+2026-05-18 11:00:08.940 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/logout - null 0
+2026-05-18 11:00:09.036 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Logout (VideoGameCharacterApi)'
+2026-05-18 11:00:09.052 +07:00 [INF] Route matched with {action = "Logout", controller = "UserAuth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Logout() on controller VideoGameCharacterApi.Controllers.UserAuthController (VideoGameCharacterApi).
+2026-05-18 11:00:09.171 +07:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-18 11:00:09.179 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.UserAuthController.Logout (VideoGameCharacterApi) in 122.3024ms
+2026-05-18 11:00:09.182 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Logout (VideoGameCharacterApi)'
+2026-05-18 11:00:09.184 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/UserAuth/logout - 200 null application/json; charset=utf-8 243.7484ms
+2026-05-18 11:01:02.433 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/login - application/json 67
+2026-05-18 11:01:02.438 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 11:01:02.440 +07:00 [INF] Route matched with {action = "Login", controller = "UserAuth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(VideoGameCharacterApi.Dtos.CreateLoginRequest) on controller VideoGameCharacterApi.Controllers.UserAuthController (VideoGameCharacterApi).
+2026-05-18 11:01:02.541 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.AuthResponse'.
+2026-05-18 11:01:02.544 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi) in 101.7906ms
+2026-05-18 11:01:02.546 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 11:01:02.548 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/UserAuth/login - 200 null application/json; charset=utf-8 115.0633ms
+2026-05-18 11:01:31.367 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/logout - null 0
+2026-05-18 11:01:31.376 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Logout (VideoGameCharacterApi)'
+2026-05-18 11:01:31.378 +07:00 [INF] Route matched with {action = "Logout", controller = "UserAuth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Logout() on controller VideoGameCharacterApi.Controllers.UserAuthController (VideoGameCharacterApi).
+2026-05-18 11:01:31.392 +07:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-18 11:01:31.396 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.UserAuthController.Logout (VideoGameCharacterApi) in 15.6521ms
+2026-05-18 11:01:31.399 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Logout (VideoGameCharacterApi)'
+2026-05-18 11:01:31.401 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/UserAuth/logout - 200 null application/json; charset=utf-8 33.7966ms
+2026-05-18 11:11:07.675 +07:00 [INF] User profile is available. Using 'C:\Users\dani.arya\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-18 11:11:08.084 +07:00 [INF] Now listening on: https://localhost:7100
+2026-05-18 11:11:08.086 +07:00 [INF] Now listening on: http://localhost:5293
+2026-05-18 11:11:08.136 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-18 11:11:08.138 +07:00 [INF] Hosting environment: Development
+2026-05-18 11:11:08.141 +07:00 [INF] Content root path: C:\Code_Program\Pribadi\Backend\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi
+2026-05-18 11:11:12.943 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/login - application/json 67
+2026-05-18 11:11:13.217 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 11:11:13.251 +07:00 [INF] Route matched with {action = "Login", controller = "UserAuth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(VideoGameCharacterApi.Dtos.CreateLoginRequest) on controller VideoGameCharacterApi.Controllers.UserAuthController (VideoGameCharacterApi).
+2026-05-18 11:11:14.520 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.AuthResponse'.
+2026-05-18 11:11:14.533 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi) in 1271.9805ms
+2026-05-18 11:11:14.538 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 11:11:14.549 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/UserAuth/login - 200 null application/json; charset=utf-8 1615.0294ms
+2026-05-18 11:11:26.209 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/login - application/json 67
+2026-05-18 11:11:26.217 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 11:11:26.220 +07:00 [INF] Route matched with {action = "Login", controller = "UserAuth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(VideoGameCharacterApi.Dtos.CreateLoginRequest) on controller VideoGameCharacterApi.Controllers.UserAuthController (VideoGameCharacterApi).
+2026-05-18 11:11:26.316 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.AuthResponse'.
+2026-05-18 11:11:26.320 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi) in 95.4732ms
+2026-05-18 11:11:26.323 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 11:11:26.324 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/UserAuth/login - 200 null application/json; charset=utf-8 115.2701ms
+2026-05-18 11:11:49.118 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/logout - null 0
+2026-05-18 11:11:49.187 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '18/05/2026 03:52:59', Current time (UTC): '18/05/2026 04:11:49'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-05-18 11:11:49.222 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '18/05/2026 03:52:59', Current time (UTC): '18/05/2026 04:11:49'.
+2026-05-18 11:11:49.236 +07:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-05-18 11:11:49.248 +07:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-18 11:11:49.252 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/UserAuth/logout - 401 0 null 133.5453ms
+2026-05-18 11:11:56.268 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/logout - null 0
+2026-05-18 11:11:56.289 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Logout (VideoGameCharacterApi)'
+2026-05-18 11:11:56.304 +07:00 [INF] Route matched with {action = "Logout", controller = "UserAuth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Logout() on controller VideoGameCharacterApi.Controllers.UserAuthController (VideoGameCharacterApi).
+2026-05-18 11:11:56.419 +07:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-18 11:11:56.425 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.UserAuthController.Logout (VideoGameCharacterApi) in 118.0029ms
+2026-05-18 11:11:56.428 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Logout (VideoGameCharacterApi)'
+2026-05-18 11:11:56.430 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/UserAuth/logout - 200 null application/json; charset=utf-8 162.7032ms
+2026-05-18 14:09:45.936 +07:00 [INF] User profile is available. Using 'C:\Users\dani.arya\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-18 14:09:46.337 +07:00 [INF] Now listening on: https://localhost:7100
+2026-05-18 14:09:46.340 +07:00 [INF] Now listening on: http://localhost:5293
+2026-05-18 14:09:46.390 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-18 14:09:46.394 +07:00 [INF] Hosting environment: Development
+2026-05-18 14:09:46.397 +07:00 [INF] Content root path: C:\Code_Program\Pribadi\Backend\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi
+2026-05-18 14:09:56.643 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/login - application/json 67
+2026-05-18 14:09:56.894 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 14:09:56.931 +07:00 [INF] Route matched with {action = "Login", controller = "UserAuth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(VideoGameCharacterApi.Dtos.CreateLoginRequest) on controller VideoGameCharacterApi.Controllers.UserAuthController (VideoGameCharacterApi).
+2026-05-18 14:09:58.199 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.AuthResponse'.
+2026-05-18 14:09:58.213 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi) in 1272.9606ms
+2026-05-18 14:09:58.217 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-18 14:09:58.225 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/UserAuth/login - 200 null application/json; charset=utf-8 1591.3781ms
+2026-05-18 14:10:28.527 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/refresh-token - null 0
+2026-05-18 14:10:28.538 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.RefreshToken (VideoGameCharacterApi)'
+2026-05-18 14:10:28.561 +07:00 [INF] Route matched with {action = "RefreshToken", controller = "UserAuth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.AuthResponse]] RefreshToken() on controller VideoGameCharacterApi.Controllers.UserAuthController (VideoGameCharacterApi).
+2026-05-18 14:10:28.601 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.AuthResponse'.
+2026-05-18 14:10:28.604 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.UserAuthController.RefreshToken (VideoGameCharacterApi) in 39.7761ms
+2026-05-18 14:10:28.607 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.RefreshToken (VideoGameCharacterApi)'
+2026-05-18 14:10:28.610 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/UserAuth/refresh-token - 200 null application/json; charset=utf-8 83.3508ms
+2026-05-18 14:10:54.097 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/refresh-token - null 0
+2026-05-18 14:10:54.111 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.RefreshToken (VideoGameCharacterApi)'
+2026-05-18 14:10:54.114 +07:00 [INF] Route matched with {action = "RefreshToken", controller = "UserAuth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.AuthResponse]] RefreshToken() on controller VideoGameCharacterApi.Controllers.UserAuthController (VideoGameCharacterApi).
+2026-05-18 14:10:54.172 +07:00 [INF] Executing UnauthorizedObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.AuthResponse'.
+2026-05-18 14:10:54.176 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.UserAuthController.RefreshToken (VideoGameCharacterApi) in 58.7049ms
+2026-05-18 14:10:54.178 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.RefreshToken (VideoGameCharacterApi)'
+2026-05-18 14:10:54.180 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/UserAuth/refresh-token - 401 null application/json; charset=utf-8 82.8676ms

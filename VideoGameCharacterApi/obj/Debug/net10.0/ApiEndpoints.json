@@ -1,0 +1,90 @@
+[
+  {
+    "ContainingType": "VideoGameCharacterApi.Controllers.ImageController",
+    "Method": "GetCharacterImage",
+    "RelativePath": "images/{fileName}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "fileName",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VideoGameCharacterApi.Controllers.UserProfileController",
+    "Method": "GetMyProfile",
+    "RelativePath": "profile",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VideoGameCharacterApi.Controllers.UserAuthController",
+    "Method": "Login",
+    "RelativePath": "UserAuth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "VideoGameCharacterApi.Dtos.CreateLoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VideoGameCharacterApi.Controllers.UserAuthController",
+    "Method": "Logout",
+    "RelativePath": "UserAuth/logout",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VideoGameCharacterApi.Controllers.UserAuthController",
+    "Method": "RefreshToken",
+    "RelativePath": "UserAuth/refresh-token",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "VideoGameCharacterApi.Dtos.AuthResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "VideoGameCharacterApi.Controllers.UserAuthController",
+    "Method": "Register",
+    "RelativePath": "UserAuth/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "VideoGameCharacterApi.Dtos.CreateRegisterRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

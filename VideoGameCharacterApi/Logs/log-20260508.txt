@@ -1,0 +1,512 @@
+2026-05-08 09:22:06.901 +07:00 [INF] User profile is available. Using 'C:\Users\dani.arya\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-08 09:22:07.352 +07:00 [INF] Now listening on: https://localhost:7100
+2026-05-08 09:22:07.354 +07:00 [INF] Now listening on: http://localhost:5293
+2026-05-08 09:22:07.415 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-08 09:22:07.417 +07:00 [INF] Hosting environment: Development
+2026-05-08 09:22:07.419 +07:00 [INF] Content root path: C:\Users\dani.arya\Downloads\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi
+2026-05-08 09:27:50.633 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/UserAuth/login - application/json 69
+2026-05-08 09:27:50.940 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-08 09:27:50.975 +07:00 [INF] Route matched with {action = "Login", controller = "UserAuth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(VideoGameCharacterApi.Dtos.CreateLoginRequest) on controller VideoGameCharacterApi.Controllers.UserAuthController (VideoGameCharacterApi).
+2026-05-08 09:27:53.513 +07:00 [INF] Executed DbCommand (124ms) [Parameters=[@request_Email='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Password], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @request_Email
+2026-05-08 09:27:53.812 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.LoginResponse'.
+2026-05-08 09:27:53.841 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi) in 2854.4726ms
+2026-05-08 09:27:53.845 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.UserAuthController.Login (VideoGameCharacterApi)'
+2026-05-08 09:27:53.864 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/UserAuth/login - 200 null application/json; charset=utf-8 3238.4907ms
+2026-05-08 09:28:04.485 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------601515954039265078570169 202766
+2026-05-08 09:28:04.559 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:28:04.577 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:28:04.632 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-05-08 09:28:04.664 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 81.5823ms
+2026-05-08 09:28:04.668 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:28:04.676 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/problem+json; charset=utf-8 190.9162ms
+2026-05-08 09:28:50.958 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------825968696813300935968628 202770
+2026-05-08 09:28:50.972 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:28:50.974 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:28:50.993 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-05-08 09:28:50.998 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 19.5716ms
+2026-05-08 09:28:51.001 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:28:51.004 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/problem+json; charset=utf-8 46.6239ms
+2026-05-08 09:30:00.893 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------129572691510302344795179 352641
+2026-05-08 09:30:00.900 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:30:00.902 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:30:00.983 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-08 09:30:00.988 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 82.9544ms
+2026-05-08 09:30:00.990 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:30:00.993 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/json; charset=utf-8 100.4385ms
+2026-05-08 09:30:12.154 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------856878770488836199838380 352524
+2026-05-08 09:30:12.159 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:30:12.161 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:30:12.177 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-08 09:30:12.180 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 16.1215ms
+2026-05-08 09:30:12.182 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:30:12.185 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/json; charset=utf-8 30.3796ms
+2026-05-08 09:30:29.623 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------090632696011870425663592 202667
+2026-05-08 09:30:29.628 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:30:29.630 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:30:29.639 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-08 09:30:29.641 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 8.0862ms
+2026-05-08 09:30:29.644 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:30:29.680 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/json; charset=utf-8 57.1351ms
+2026-05-08 09:30:33.127 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------903019043121099942624456 202560
+2026-05-08 09:30:33.131 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:30:33.132 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:30:33.138 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-08 09:30:33.140 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 5.94ms
+2026-05-08 09:30:33.141 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:30:33.145 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/json; charset=utf-8 17.4661ms
+2026-05-08 09:30:41.419 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------632228413626190217384296 202560
+2026-05-08 09:30:41.425 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:30:41.426 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:30:41.434 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-08 09:30:41.436 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 7.1462ms
+2026-05-08 09:30:41.438 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:30:41.442 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/json; charset=utf-8 21.7684ms
+2026-05-08 09:31:09.569 +07:00 [INF] User profile is available. Using 'C:\Users\dani.arya\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-08 09:31:09.934 +07:00 [INF] Now listening on: https://localhost:7100
+2026-05-08 09:31:09.936 +07:00 [INF] Now listening on: http://localhost:5293
+2026-05-08 09:31:10.147 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-08 09:31:10.150 +07:00 [INF] Hosting environment: Development
+2026-05-08 09:31:10.152 +07:00 [INF] Content root path: C:\Users\dani.arya\Downloads\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi
+2026-05-08 09:31:19.543 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------382160716840620222868884 202560
+2026-05-08 09:31:19.830 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:31:19.862 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:31:20.218 +07:00 [INF] Executing BadRequestObjectResult, writing value of type '<>f__AnonymousType0`1[[System.Collections.Generic.List`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-08 09:31:20.236 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 365.7897ms
+2026-05-08 09:31:20.238 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:31:20.255 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/json; charset=utf-8 720.8937ms
+2026-05-08 09:31:59.789 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------768003046576247741697477 202560
+2026-05-08 09:31:59.810 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:31:59.812 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:31:59.844 +07:00 [INF] Executing BadRequestObjectResult, writing value of type '<>f__AnonymousType0`1[[System.Collections.Generic.List`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-08 09:31:59.849 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 33.3807ms
+2026-05-08 09:31:59.852 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:31:59.857 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/json; charset=utf-8 68.2644ms
+2026-05-08 09:32:06.798 +07:00 [INF] User profile is available. Using 'C:\Users\dani.arya\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-08 09:32:07.197 +07:00 [INF] Now listening on: https://localhost:7100
+2026-05-08 09:32:07.199 +07:00 [INF] Now listening on: http://localhost:5293
+2026-05-08 09:32:07.392 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-08 09:32:07.393 +07:00 [INF] Hosting environment: Development
+2026-05-08 09:32:07.395 +07:00 [INF] Content root path: C:\Users\dani.arya\Downloads\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi
+2026-05-08 09:32:10.581 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------368002174117158349094110 202560
+2026-05-08 09:32:10.904 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:32:10.944 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:32:11.331 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-08 09:32:11.350 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 395.4596ms
+2026-05-08 09:32:11.356 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:32:11.375 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/json; charset=utf-8 799.8579ms
+2026-05-08 09:32:56.404 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------316220554422192927802974 202880
+2026-05-08 09:32:56.413 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:32:56.415 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:32:56.440 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-08 09:32:56.443 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 25.5912ms
+2026-05-08 09:32:56.445 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:32:56.449 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/json; charset=utf-8 45.3577ms
+2026-05-08 09:37:24.223 +07:00 [INF] User profile is available. Using 'C:\Users\dani.arya\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-08 09:37:24.594 +07:00 [INF] Now listening on: https://localhost:7100
+2026-05-08 09:37:24.596 +07:00 [INF] Now listening on: http://localhost:5293
+2026-05-08 09:37:24.782 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-08 09:37:24.786 +07:00 [INF] Hosting environment: Development
+2026-05-08 09:37:24.788 +07:00 [INF] Content root path: C:\Users\dani.arya\Downloads\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi
+2026-05-08 09:37:33.962 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------680074711304340203065406 202663
+2026-05-08 09:37:34.274 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:37:34.314 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:37:34.586 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-05-08 09:37:34.623 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 301.2639ms
+2026-05-08 09:37:34.629 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:37:34.644 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/problem+json; charset=utf-8 695.3458ms
+2026-05-08 09:37:40.155 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------372625001459871572064539 202663
+2026-05-08 09:37:40.167 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:37:40.169 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:37:40.196 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-05-08 09:37:40.200 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 27.014ms
+2026-05-08 09:37:40.202 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:37:40.206 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/problem+json; charset=utf-8 51.0284ms
+2026-05-08 09:37:41.002 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------660771647327609798079230 202663
+2026-05-08 09:37:41.013 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:37:41.015 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:37:41.030 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-05-08 09:37:41.032 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 14.3703ms
+2026-05-08 09:37:41.034 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:37:41.037 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/problem+json; charset=utf-8 35.0952ms
+2026-05-08 09:37:43.567 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------490759464034891709494161 202560
+2026-05-08 09:37:43.569 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:37:43.571 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:37:43.630 +07:00 [INF] Executing BadRequestObjectResult, writing value of type '<>f__AnonymousType0`1[[System.Collections.Generic.IDictionary`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String[], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-08 09:37:43.635 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 60.0606ms
+2026-05-08 09:37:43.637 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:37:43.641 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/json; charset=utf-8 74.368ms
+2026-05-08 09:37:47.018 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------782186099762858584029696 202663
+2026-05-08 09:37:47.022 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:37:47.024 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:37:47.032 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-05-08 09:37:47.035 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 8.9586ms
+2026-05-08 09:37:47.037 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:37:47.040 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/problem+json; charset=utf-8 22.2607ms
+2026-05-08 09:37:50.723 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------586424180586603384517203 202560
+2026-05-08 09:37:50.728 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:37:50.729 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:37:50.738 +07:00 [INF] Executing BadRequestObjectResult, writing value of type '<>f__AnonymousType0`1[[System.Collections.Generic.IDictionary`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String[], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-08 09:37:50.743 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 10.8861ms
+2026-05-08 09:37:50.744 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:37:50.747 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/json; charset=utf-8 24.3608ms
+2026-05-08 09:37:58.350 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------842285931046187563899336 202449
+2026-05-08 09:37:58.358 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:37:58.359 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:37:58.370 +07:00 [INF] Executing BadRequestObjectResult, writing value of type '<>f__AnonymousType0`1[[System.Collections.Generic.IDictionary`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String[], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-08 09:37:58.373 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 9.9367ms
+2026-05-08 09:37:58.375 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:37:58.378 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/json; charset=utf-8 28.708ms
+2026-05-08 09:38:04.216 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------014129419607120806841593 167
+2026-05-08 09:38:04.222 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:38:04.225 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:38:04.228 +07:00 [INF] Executing BadRequestObjectResult, writing value of type '<>f__AnonymousType0`1[[System.Collections.Generic.IDictionary`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String[], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-08 09:38:04.231 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 3.8672ms
+2026-05-08 09:38:04.233 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:38:04.234 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/json; charset=utf-8 18.3597ms
+2026-05-08 09:38:05.202 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------043714148631400402342643 167
+2026-05-08 09:38:05.206 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:38:05.208 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:38:05.212 +07:00 [INF] Executing BadRequestObjectResult, writing value of type '<>f__AnonymousType0`1[[System.Collections.Generic.IDictionary`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String[], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-08 09:38:05.215 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 3.9709ms
+2026-05-08 09:38:05.216 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:38:05.218 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/json; charset=utf-8 15.6293ms
+2026-05-08 09:38:11.290 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------693590623976250340321563 202780
+2026-05-08 09:38:11.295 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:38:11.298 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:38:11.311 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-05-08 09:38:11.313 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 12.1998ms
+2026-05-08 09:38:11.316 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:38:11.320 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/problem+json; charset=utf-8 29.6755ms
+2026-05-08 09:38:15.267 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------820991665751017999949705 202677
+2026-05-08 09:38:15.272 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:38:15.274 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:38:15.283 +07:00 [INF] Executing BadRequestObjectResult, writing value of type '<>f__AnonymousType0`1[[System.Collections.Generic.IDictionary`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String[], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-08 09:38:15.285 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 8.3245ms
+2026-05-08 09:38:15.287 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:38:15.291 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/json; charset=utf-8 23.6696ms
+2026-05-08 09:38:19.049 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------309051937002440506262899 202560
+2026-05-08 09:38:19.053 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:38:19.055 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:38:19.063 +07:00 [INF] Executing BadRequestObjectResult, writing value of type '<>f__AnonymousType0`1[[System.Collections.Generic.IDictionary`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String[], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-08 09:38:19.065 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 7.7846ms
+2026-05-08 09:38:19.067 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:38:19.070 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/json; charset=utf-8 20.9795ms
+2026-05-08 09:38:22.567 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------742613255273422247385776 202780
+2026-05-08 09:38:22.570 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:38:22.571 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:38:22.582 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-05-08 09:38:22.584 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 10.4452ms
+2026-05-08 09:38:22.587 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:38:22.591 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/problem+json; charset=utf-8 23.7319ms
+2026-05-08 09:38:50.788 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------286838862831069747704940 202677
+2026-05-08 09:38:50.791 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:38:50.793 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:38:50.801 +07:00 [INF] Executing BadRequestObjectResult, writing value of type '<>f__AnonymousType0`1[[System.Collections.Generic.IDictionary`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String[], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-08 09:38:50.803 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 7.6745ms
+2026-05-08 09:38:50.805 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:38:50.809 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/json; charset=utf-8 21.1519ms
+2026-05-08 09:39:17.655 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7100/VideoGameCharacters - multipart/form-data; boundary=--------------------------509270357195771951095446 202560
+2026-05-08 09:39:17.660 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:39:17.662 +07:00 [INF] Route matched with {action = "AddCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] AddCharacter(VideoGameCharacterApi.Dtos.CreateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:39:17.670 +07:00 [INF] Executing BadRequestObjectResult, writing value of type '<>f__AnonymousType0`1[[System.Collections.Generic.IDictionary`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String[], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-08 09:39:17.673 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi) in 8.6755ms
+2026-05-08 09:39:17.675 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.AddCharacter (VideoGameCharacterApi)'
+2026-05-08 09:39:17.679 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7100/VideoGameCharacters - 400 null application/json; charset=utf-8 24.2665ms
+2026-05-08 09:52:49.231 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7100/VideoGameCharacters - null null
+2026-05-08 09:52:49.237 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacters (VideoGameCharacterApi)'
+2026-05-08 09:52:49.256 +07:00 [INF] Route matched with {action = "GetCharacters", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.PagedResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]]] GetCharacters(VideoGameCharacterApi.Dtos.CharacterQueryParameters) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:52:52.130 +07:00 [INF] Executed DbCommand (120ms) [Parameters=[@SearchQuery='?' (Size = 100), @PageNumber='?' (DbType = Int32), @PageSize='?' (DbType = Int32), @TotalCount='?' (Direction = Output) (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+EXEC sp_GetAllCharacters @SearchQuery, @PageNumber, @PageSize, @TotalCount OUTPUT
+2026-05-08 09:52:52.255 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.PagedResult`1[[VideoGameCharacterApi.Dtos.CharacterAllResponse, VideoGameCharacterApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-08 09:52:52.267 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacters (VideoGameCharacterApi) in 3006.77ms
+2026-05-08 09:52:52.270 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacters (VideoGameCharacterApi)'
+2026-05-08 09:52:52.281 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7100/VideoGameCharacters - 200 null application/json; charset=utf-8 3049.58ms
+2026-05-08 09:54:12.243 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7100/VideoGameCharacters/2 - null null
+2026-05-08 09:54:12.253 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '07/05/2026 07:40:18', Current time (UTC): '08/05/2026 02:54:12'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-05-08 09:54:12.280 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '07/05/2026 07:40:18', Current time (UTC): '08/05/2026 02:54:12'.
+2026-05-08 09:54:12.284 +07:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|Player)
+2026-05-08 09:54:12.291 +07:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-08 09:54:12.294 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7100/VideoGameCharacters/2 - 401 0 null 50.9237ms
+2026-05-08 09:54:18.333 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7100/VideoGameCharacters/2 - null null
+2026-05-08 09:54:18.338 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi)'
+2026-05-08 09:54:18.350 +07:00 [INF] Route matched with {action = "GetCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] GetCharacter(Int32) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 09:54:18.671 +07:00 [INF] Executed DbCommand (19ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [c0].[Id], [c0].[Game], [c0].[ImagePath], [c0].[Name], [c0].[Role], [s].[Id], [s].[CharacterId], [s].[DamageType], [s].[Name]
+FROM (
+    SELECT TOP(1) [c].[Id], [c].[Game], [c].[ImagePath], [c].[Name], [c].[Role]
+    FROM [Characters] AS [c]
+    WHERE [c].[Id] = @id
+) AS [c0]
+LEFT JOIN [Skill] AS [s] ON [c0].[Id] = [s].[CharacterId]
+ORDER BY [c0].[Id]
+2026-05-08 09:54:18.713 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.CharacterResponse'.
+2026-05-08 09:54:18.725 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi) in 372.506ms
+2026-05-08 09:54:18.728 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi)'
+2026-05-08 09:54:18.729 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7100/VideoGameCharacters/2 - 200 null application/json; charset=utf-8 396.2096ms
+2026-05-08 10:00:55.683 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7100/VideoGameCharacters - null null
+2026-05-08 10:00:55.688 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacters (VideoGameCharacterApi)'
+2026-05-08 10:00:55.691 +07:00 [INF] Route matched with {action = "GetCharacters", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.PagedResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]]] GetCharacters(VideoGameCharacterApi.Dtos.CharacterQueryParameters) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 10:00:55.828 +07:00 [INF] Executed DbCommand (18ms) [Parameters=[@SearchQuery='?' (Size = 100), @PageNumber='?' (DbType = Int32), @PageSize='?' (DbType = Int32), @TotalCount='?' (Direction = Output) (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+EXEC sp_GetAllCharacters @SearchQuery, @PageNumber, @PageSize, @TotalCount OUTPUT
+2026-05-08 10:00:55.833 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.PagedResult`1[[VideoGameCharacterApi.Dtos.CharacterAllResponse, VideoGameCharacterApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-08 10:00:55.836 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacters (VideoGameCharacterApi) in 143.0423ms
+2026-05-08 10:00:55.839 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacters (VideoGameCharacterApi)'
+2026-05-08 10:00:55.840 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7100/VideoGameCharacters - 200 null application/json; charset=utf-8 157.4678ms
+2026-05-08 11:07:14.465 +07:00 [INF] User profile is available. Using 'C:\Users\dani.arya\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-08 11:07:14.983 +07:00 [INF] Now listening on: https://localhost:7100
+2026-05-08 11:07:14.987 +07:00 [INF] Now listening on: http://localhost:5293
+2026-05-08 11:07:15.342 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-08 11:07:15.345 +07:00 [INF] Hosting environment: Development
+2026-05-08 11:07:15.346 +07:00 [INF] Content root path: C:\Users\dani.arya\Downloads\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi
+2026-05-08 11:07:26.925 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7100/VideoGameCharacters/2 - null null
+2026-05-08 11:07:27.337 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi)'
+2026-05-08 11:07:27.372 +07:00 [INF] Route matched with {action = "GetCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] GetCharacter(Int32) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 11:07:30.066 +07:00 [INF] Executed DbCommand (153ms) [Parameters=[@CharId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+EXEC dbo.SP_GETCHARACTERBYID @CharId
+2026-05-08 11:07:30.117 +07:00 [ERR] An exception occurred while iterating over the results of a query for context type 'VideoGameCharacterApi.Data.AppDbContext'.
+System.ArgumentException: An item with the same key has already been added. Key: CharacterId
+   at System.Collections.Generic.Dictionary`2.TryInsert(TKey key, TValue value, InsertionBehavior behavior)
+   at System.Collections.Generic.Dictionary`2.Add(TKey key, TValue value)
+   at System.Linq.Enumerable.ToDictionary[TSource,TKey,TElement](IEnumerable`1 source, Func`2 keySelector, Func`2 elementSelector, IEqualityComparer`1 comparer)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.BuildIndexMap(IReadOnlyList`1 columnNames, DbDataReader dataReader)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: An item with the same key has already been added. Key: CharacterId
+   at System.Collections.Generic.Dictionary`2.TryInsert(TKey key, TValue value, InsertionBehavior behavior)
+   at System.Collections.Generic.Dictionary`2.Add(TKey key, TValue value)
+   at System.Linq.Enumerable.ToDictionary[TSource,TKey,TElement](IEnumerable`1 source, Func`2 keySelector, Func`2 elementSelector, IEqualityComparer`1 comparer)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.BuildIndexMap(IReadOnlyList`1 columnNames, DbDataReader dataReader)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2026-05-08 11:08:41.522 +07:00 [INF] User profile is available. Using 'C:\Users\dani.arya\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-08 11:08:41.925 +07:00 [INF] Now listening on: https://localhost:7100
+2026-05-08 11:08:41.926 +07:00 [INF] Now listening on: http://localhost:5293
+2026-05-08 11:08:42.214 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-08 11:08:42.216 +07:00 [INF] Hosting environment: Development
+2026-05-08 11:08:42.219 +07:00 [INF] Content root path: C:\Users\dani.arya\Downloads\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi
+2026-05-08 11:08:53.869 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7100/VideoGameCharacters/2 - null null
+2026-05-08 11:08:54.166 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi)'
+2026-05-08 11:08:54.212 +07:00 [INF] Route matched with {action = "GetCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] GetCharacter(Int32) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 11:08:56.492 +07:00 [INF] Executed DbCommand (132ms) [Parameters=[@CharId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+EXEC dbo.SP_GETCHARACTERBYID @CharId
+2026-05-08 11:08:56.558 +07:00 [ERR] An exception occurred while iterating over the results of a query for context type 'VideoGameCharacterApi.Data.AppDbContext'.
+System.ArgumentException: An item with the same key has already been added. Key: CharacterId
+   at System.Collections.Generic.Dictionary`2.TryInsert(TKey key, TValue value, InsertionBehavior behavior)
+   at System.Collections.Generic.Dictionary`2.Add(TKey key, TValue value)
+   at System.Linq.Enumerable.ToDictionary[TSource,TKey,TElement](IEnumerable`1 source, Func`2 keySelector, Func`2 elementSelector, IEqualityComparer`1 comparer)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.BuildIndexMap(IReadOnlyList`1 columnNames, DbDataReader dataReader)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: An item with the same key has already been added. Key: CharacterId
+   at System.Collections.Generic.Dictionary`2.TryInsert(TKey key, TValue value, InsertionBehavior behavior)
+   at System.Collections.Generic.Dictionary`2.Add(TKey key, TValue value)
+   at System.Linq.Enumerable.ToDictionary[TSource,TKey,TElement](IEnumerable`1 source, Func`2 keySelector, Func`2 elementSelector, IEqualityComparer`1 comparer)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.BuildIndexMap(IReadOnlyList`1 columnNames, DbDataReader dataReader)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2026-05-08 11:17:25.141 +07:00 [INF] User profile is available. Using 'C:\Users\dani.arya\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-08 11:17:25.544 +07:00 [INF] Now listening on: https://localhost:7100
+2026-05-08 11:17:25.548 +07:00 [INF] Now listening on: http://localhost:5293
+2026-05-08 11:17:25.620 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-08 11:17:25.622 +07:00 [INF] Hosting environment: Development
+2026-05-08 11:17:25.624 +07:00 [INF] Content root path: C:\Users\dani.arya\Downloads\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi
+2026-05-08 11:17:32.048 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7100/VideoGameCharacters/2 - null null
+2026-05-08 11:17:32.347 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi)'
+2026-05-08 11:17:32.384 +07:00 [INF] Route matched with {action = "GetCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] GetCharacter(Int32) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 11:17:34.607 +07:00 [INF] Executed DbCommand (135ms) [Parameters=[@CharId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+EXEC dbo.SP_GETCHARACTERBYID @CharId
+2026-05-08 11:17:34.681 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.CharacterResponse'.
+2026-05-08 11:17:34.704 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi) in 2309.3674ms
+2026-05-08 11:17:34.709 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi)'
+2026-05-08 11:17:34.759 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7100/VideoGameCharacters/2 - 200 null application/json; charset=utf-8 2714.3108ms
+2026-05-08 11:17:40.460 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7100/VideoGameCharacters/2 - null null
+2026-05-08 11:17:40.469 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi)'
+2026-05-08 11:17:40.471 +07:00 [INF] Route matched with {action = "GetCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] GetCharacter(Int32) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 11:17:40.495 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@CharId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+EXEC dbo.SP_GETCHARACTERBYID @CharId
+2026-05-08 11:17:40.501 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.CharacterResponse'.
+2026-05-08 11:17:40.505 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi) in 30.4699ms
+2026-05-08 11:17:40.507 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi)'
+2026-05-08 11:17:40.509 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7100/VideoGameCharacters/2 - 200 null application/json; charset=utf-8 48.9227ms
+2026-05-08 11:17:42.262 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7100/VideoGameCharacters/2 - null null
+2026-05-08 11:17:42.275 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi)'
+2026-05-08 11:17:42.278 +07:00 [INF] Route matched with {action = "GetCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] GetCharacter(Int32) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 11:17:42.389 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@CharId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+EXEC dbo.SP_GETCHARACTERBYID @CharId
+2026-05-08 11:17:42.394 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.CharacterResponse'.
+2026-05-08 11:17:42.397 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi) in 115.5193ms
+2026-05-08 11:17:42.399 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi)'
+2026-05-08 11:17:42.401 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7100/VideoGameCharacters/2 - 200 null application/json; charset=utf-8 138.8531ms
+2026-05-08 11:17:43.787 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7100/VideoGameCharacters/2 - null null
+2026-05-08 11:17:43.791 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi)'
+2026-05-08 11:17:43.794 +07:00 [INF] Route matched with {action = "GetCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] GetCharacter(Int32) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 11:17:43.799 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@CharId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+EXEC dbo.SP_GETCHARACTERBYID @CharId
+2026-05-08 11:17:43.802 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.CharacterResponse'.
+2026-05-08 11:17:43.805 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi) in 8.501ms
+2026-05-08 11:17:43.807 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi)'
+2026-05-08 11:17:43.808 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7100/VideoGameCharacters/2 - 200 null application/json; charset=utf-8 21.5137ms
+2026-05-08 14:02:12.368 +07:00 [INF] User profile is available. Using 'C:\Users\dani.arya\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-08 14:02:12.941 +07:00 [INF] Now listening on: https://localhost:7100
+2026-05-08 14:02:12.945 +07:00 [INF] Now listening on: http://localhost:5293
+2026-05-08 14:02:13.291 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-08 14:02:13.293 +07:00 [INF] Hosting environment: Development
+2026-05-08 14:02:13.295 +07:00 [INF] Content root path: C:\Users\dani.arya\Downloads\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi
+2026-05-08 14:02:18.474 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7100/VideoGameCharacters/2 - null null
+2026-05-08 14:02:18.867 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi)'
+2026-05-08 14:02:18.907 +07:00 [INF] Route matched with {action = "GetCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] GetCharacter(Int32) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 14:02:21.432 +07:00 [INF] Executed DbCommand (129ms) [Parameters=[@CharId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+EXEC dbo.SP_GETCHARACTERBYID @CharId
+2026-05-08 14:02:21.506 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.CharacterResponse'.
+2026-05-08 14:02:21.527 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi) in 2609.6346ms
+2026-05-08 14:02:21.532 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi)'
+2026-05-08 14:02:21.552 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7100/VideoGameCharacters/2 - 200 null application/json; charset=utf-8 3085.4796ms
+2026-05-08 14:02:36.725 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7100/VideoGameCharacters - null null
+2026-05-08 14:02:36.734 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacters (VideoGameCharacterApi)'
+2026-05-08 14:02:36.750 +07:00 [INF] Route matched with {action = "GetCharacters", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.PagedResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]]] GetCharacters(VideoGameCharacterApi.Dtos.CharacterQueryParameters) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 14:02:36.807 +07:00 [INF] Executed DbCommand (15ms) [Parameters=[@SearchQuery='?' (Size = 100), @PageNumber='?' (DbType = Int32), @PageSize='?' (DbType = Int32), @TotalCount='?' (Direction = Output) (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+EXEC sp_GetAllCharacters @SearchQuery, @PageNumber, @PageSize, @TotalCount OUTPUT
+2026-05-08 14:02:36.896 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.PagedResult`1[[VideoGameCharacterApi.Dtos.CharacterAllResponse, VideoGameCharacterApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-08 14:02:36.906 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacters (VideoGameCharacterApi) in 153.2422ms
+2026-05-08 14:02:36.908 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacters (VideoGameCharacterApi)'
+2026-05-08 14:02:36.911 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7100/VideoGameCharacters - 200 null application/json; charset=utf-8 186.291ms
+2026-05-08 14:03:52.058 +07:00 [INF] User profile is available. Using 'C:\Users\dani.arya\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-08 14:03:52.408 +07:00 [INF] Now listening on: https://localhost:7100
+2026-05-08 14:03:52.410 +07:00 [INF] Now listening on: http://localhost:5293
+2026-05-08 14:03:52.460 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-08 14:03:52.462 +07:00 [INF] Hosting environment: Development
+2026-05-08 14:03:52.462 +07:00 [INF] Content root path: C:\Users\dani.arya\Downloads\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi
+2026-05-08 14:03:58.832 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7100/VideoGameCharacters - null null
+2026-05-08 14:03:59.144 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacters (VideoGameCharacterApi)'
+2026-05-08 14:03:59.181 +07:00 [INF] Route matched with {action = "GetCharacters", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.PagedResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]]] GetCharacters(VideoGameCharacterApi.Dtos.CharacterQueryParameters) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 14:04:01.313 +07:00 [INF] Executed DbCommand (114ms) [Parameters=[@SearchQuery='?' (Size = 100), @PageNumber='?' (DbType = Int32), @PageSize='?' (DbType = Int32), @TotalCount='?' (Direction = Output) (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+EXEC sp_GetAllCharacters @SearchQuery, @PageNumber, @PageSize, @TotalCount OUTPUT
+2026-05-08 14:04:01.459 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.PagedResult`1[[VideoGameCharacterApi.Dtos.CharacterAllResponse, VideoGameCharacterApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-08 14:04:01.481 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacters (VideoGameCharacterApi) in 2291.4252ms
+2026-05-08 14:04:01.488 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacters (VideoGameCharacterApi)'
+2026-05-08 14:04:01.510 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7100/VideoGameCharacters - 200 null application/json; charset=utf-8 2687.3185ms
+2026-05-08 14:04:13.135 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7100/VideoGameCharacters/2 - null null
+2026-05-08 14:04:13.148 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi)'
+2026-05-08 14:04:13.161 +07:00 [INF] Route matched with {action = "GetCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] GetCharacter(Int32) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 14:04:13.220 +07:00 [INF] Executed DbCommand (13ms) [Parameters=[@CharId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+EXEC dbo.SP_GETCHARACTERBYID @CharId
+2026-05-08 14:04:13.232 +07:00 [INF] Executing OkObjectResult, writing value of type 'VideoGameCharacterApi.Dtos.CharacterResponse'.
+2026-05-08 14:04:13.240 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi) in 75.3542ms
+2026-05-08 14:04:13.244 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi)'
+2026-05-08 14:04:13.247 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7100/VideoGameCharacters/2 - 200 null application/json; charset=utf-8 112.3338ms
+2026-05-08 14:04:49.232 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7100/images/6a3abc4d-9aff-431d-8b79-8251c3ceb729.jpg - null null
+2026-05-08 14:04:49.244 +07:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|Player)
+2026-05-08 14:04:49.253 +07:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-05-08 14:04:49.256 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7100/images/6a3abc4d-9aff-431d-8b79-8251c3ceb729.jpg - 401 0 null 23.9027ms
+2026-05-08 14:05:08.831 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7100/images/6a3abc4d-9aff-431d-8b79-8251c3ceb729.jpg - null null
+2026-05-08 14:05:08.835 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.ImageController.GetCharacterImage (VideoGameCharacterApi)'
+2026-05-08 14:05:08.839 +07:00 [INF] Route matched with {action = "GetCharacterImage", controller = "Image"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetCharacterImage(System.String) on controller VideoGameCharacterApi.Controllers.ImageController (VideoGameCharacterApi).
+2026-05-08 14:05:08.850 +07:00 [INF] Executing FileStreamResult, sending file with download name '' ...
+2026-05-08 14:05:08.884 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.ImageController.GetCharacterImage (VideoGameCharacterApi) in 42.3209ms
+2026-05-08 14:05:08.887 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.ImageController.GetCharacterImage (VideoGameCharacterApi)'
+2026-05-08 14:05:08.889 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7100/images/6a3abc4d-9aff-431d-8b79-8251c3ceb729.jpg - 200 202228 image/jpeg 58.2411ms
+2026-05-08 14:06:24.355 +07:00 [INF] Request starting HTTP/2 PUT https://localhost:7100/VideoGameCharacters/2343 - application/json 80
+2026-05-08 14:06:24.362 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.UpdateCharacter (VideoGameCharacterApi)'
+2026-05-08 14:06:24.376 +07:00 [INF] Route matched with {action = "UpdateCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateCharacter(Int32, VideoGameCharacterApi.Dtos.UpdateCharacterRequest) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 14:06:24.685 +07:00 [INF] Executed DbCommand (13ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [c].[Id], [c].[Game], [c].[ImagePath], [c].[Name], [c].[Role]
+FROM [Characters] AS [c]
+WHERE [c].[Id] = @p
+2026-05-08 14:06:24.694 +07:00 [INF] Executing NotFoundObjectResult, writing value of type 'System.String'.
+2026-05-08 14:06:24.696 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.UpdateCharacter (VideoGameCharacterApi) in 317.1325ms
+2026-05-08 14:06:24.699 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.UpdateCharacter (VideoGameCharacterApi)'
+2026-05-08 14:06:24.702 +07:00 [INF] Request finished HTTP/2 PUT https://localhost:7100/VideoGameCharacters/2343 - 404 null text/plain; charset=utf-8 346.2882ms
+2026-05-08 14:06:47.890 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7100/VideoGameCharacters/232 - null null
+2026-05-08 14:06:47.895 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi)'
+2026-05-08 14:06:47.896 +07:00 [INF] Route matched with {action = "GetCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] GetCharacter(Int32) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 14:06:47.953 +07:00 [INF] Executed DbCommand (11ms) [Parameters=[@CharId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+EXEC dbo.SP_GETCHARACTERBYID @CharId
+2026-05-08 14:06:47.956 +07:00 [INF] Executing NotFoundObjectResult, writing value of type 'System.String'.
+2026-05-08 14:06:47.959 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi) in 60.4135ms
+2026-05-08 14:06:47.961 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi)'
+2026-05-08 14:06:47.963 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7100/VideoGameCharacters/232 - 404 null text/plain; charset=utf-8 73.1332ms
+2026-05-08 14:08:57.517 +07:00 [INF] User profile is available. Using 'C:\Users\dani.arya\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-08 14:08:57.876 +07:00 [INF] Now listening on: https://localhost:7100
+2026-05-08 14:08:57.878 +07:00 [INF] Now listening on: http://localhost:5293
+2026-05-08 14:08:58.106 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-08 14:08:58.111 +07:00 [INF] Hosting environment: Development
+2026-05-08 14:08:58.113 +07:00 [INF] Content root path: C:\Users\dani.arya\Downloads\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi
+2026-05-08 14:09:05.756 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7100/VideoGameCharacters/232 - null null
+2026-05-08 14:09:06.067 +07:00 [INF] Executing endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi)'
+2026-05-08 14:09:06.105 +07:00 [INF] Route matched with {action = "GetCharacter", controller = "VideoGameCharacters"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[VideoGameCharacterApi.Dtos.CharacterResponse]] GetCharacter(Int32) on controller VideoGameCharacterApi.Controllers.VideoGameCharactersController (VideoGameCharacterApi).
+2026-05-08 14:09:08.366 +07:00 [INF] Executed DbCommand (125ms) [Parameters=[@CharId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+EXEC dbo.SP_GETCHARACTERBYID @CharId
+2026-05-08 14:09:08.419 +07:00 [INF] Executing NotFoundObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-08 14:09:08.446 +07:00 [INF] Executed action VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi) in 2328.2073ms
+2026-05-08 14:09:08.450 +07:00 [INF] Executed endpoint 'VideoGameCharacterApi.Controllers.VideoGameCharactersController.GetCharacter (VideoGameCharacterApi)'
+2026-05-08 14:09:08.471 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7100/VideoGameCharacters/232 - 404 null application/json; charset=utf-8 2722.2406ms
+2026-05-08 17:08:12.661 +07:00 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-05-08 17:08:12.708 +07:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2026-05-08 17:08:12.741 +07:00 [INF] Executed DbCommand (31ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_getapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session', @LockMode = 'Exclusive';
+SELECT @result
+2026-05-08 17:08:12.796 +07:00 [INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+IF OBJECT_ID(N'[__EFMigrationsHistory]') IS NULL
+BEGIN
+    CREATE TABLE [__EFMigrationsHistory] (
+        [MigrationId] nvarchar(150) NOT NULL,
+        [ProductVersion] nvarchar(32) NOT NULL,
+        CONSTRAINT [PK___EFMigrationsHistory] PRIMARY KEY ([MigrationId])
+    );
+END;
+2026-05-08 17:08:12.802 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-05-08 17:08:12.803 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-05-08 17:08:12.818 +07:00 [INF] Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-05-08 17:08:12.826 +07:00 [INF] Applying migration '20260508100750_AddRefreshTable'.
+2026-05-08 17:08:12.858 +07:00 [INF] Executed DbCommand (18ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [CharacterSkillFlatDto] (
+    [CharacterId] int NOT NULL,
+    [CharacterName] nvarchar(max) NOT NULL,
+    [Game] nvarchar(max) NOT NULL,
+    [Role] nvarchar(max) NOT NULL,
+    [ImagePath] nvarchar(max) NULL,
+    [SkillId] int NULL,
+    [SkillName] nvarchar(max) NULL,
+    [DamageType] nvarchar(max) NULL
+);
+2026-05-08 17:08:12.868 +07:00 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [RefreshToken] (
+    [Id] int NOT NULL IDENTITY,
+    [Token] nvarchar(max) NOT NULL,
+    [Expires] datetime2 NOT NULL,
+    [Created] datetime2 NOT NULL,
+    [Revoked] datetime2 NULL,
+    [UserId] uniqueidentifier NOT NULL,
+    CONSTRAINT [PK_RefreshToken] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_RefreshToken_Users_UserId] FOREIGN KEY ([UserId]) REFERENCES [Users] ([Id]) ON DELETE CASCADE
+);
+2026-05-08 17:08:12.876 +07:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_RefreshToken_UserId] ON [RefreshToken] ([UserId]);
+2026-05-08 17:08:12.881 +07:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20260508100750_AddRefreshTable', N'10.0.7');
+2026-05-08 17:08:12.889 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_releaseapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session';
+SELECT @result

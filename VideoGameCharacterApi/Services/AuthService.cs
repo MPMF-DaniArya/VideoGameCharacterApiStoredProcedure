@@ -103,7 +103,7 @@ namespace VideoGameCharacterApi.Services
         {
             using var connection = context.CreateConnection();
 
-            var profileUser = await connection.QueryFirstOrDefaultAsync(
+            var profileUser = await connection.QueryFirstOrDefaultAsync<UserProfileResponse>(
                 "SP_GET_PROFILE_USER",
                 new { idUser = userId }
             );

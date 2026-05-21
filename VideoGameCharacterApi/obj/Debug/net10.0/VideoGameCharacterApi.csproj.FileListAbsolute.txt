@@ -346,3 +346,4 @@ C:\Code_Program\Pribadi\Backend\video-game-character-api-master\VideoGameCharact
 C:\Code_Program\Pribadi\Backend\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi\obj\Debug\net10.0\VideoGameCharacterApi.pdb
 C:\Code_Program\Pribadi\Backend\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi\obj\Debug\net10.0\VideoGameCharacterApi.genruntimeconfig.cache
 C:\Code_Program\Pribadi\Backend\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi\obj\Debug\net10.0\ref\VideoGameCharacterApi.dll
+C:\Code_Program\Pribadi\Backend\video-game-character-api-master\VideoGameCharacterApi-master\VideoGameCharacterApi\obj\Debug\net10.0\VideoGameCharacterApi.sourcelink.json

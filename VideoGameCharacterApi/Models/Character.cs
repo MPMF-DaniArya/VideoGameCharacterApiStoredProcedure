@@ -3,11 +3,9 @@
 public class Character
 {
     public int Id { get; set; }
-    public string Name { get; set; } = string.Empty;
-    public string Game { get; set; } = string.Empty;
-    public string Role { get; set; } = string.Empty;
-    public string ImagePath { get; set; }
-
-    public List<Skill> Skills { get; set; } = new();
+    public string Name { get; set; }
+    public string Game { get; set; }
+    public string Description { get; set; }
+    public string ImageUrl { get; set; }
 }
     

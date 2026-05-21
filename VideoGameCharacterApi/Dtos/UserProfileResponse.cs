@@ -1,8 +1,8 @@
 ﻿namespace VideoGameCharacterApi.Dtos
 {
     public record UserProfileResponse(
-        Guid id,
-        string email,
+        Guid Id,
+        string Email,
         string Role,
         string Username,
         string Address,

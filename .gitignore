@@ -1,0 +1,8 @@
+## Folder Cache Visual Studio
+.vs/
+
+## Folder Build Output .NET (Sangat Wajib Diabaikan)
+[Dd]ebug/
+[Rr]elease/
+obj/
+bin/

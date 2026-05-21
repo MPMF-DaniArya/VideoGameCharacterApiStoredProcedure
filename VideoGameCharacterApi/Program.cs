@@ -22,7 +22,7 @@ builder.Services.AddSingleton<DapperContext>();
 QuestPDF.Settings.License = LicenseType.Community;
 
 //builder.Services.AddScoped<ReportService>();
-//builder.Services.AddScoped<IVideoGameCharacterService, VideoGameCharacterService>();
+builder.Services.AddScoped<IVideoGameCharacterService, VideoGameCharacterService>();
 builder.Services.AddScoped<IAuthService, AuthService>();
 builder.Services.AddScoped<IPasswordHasher<User>, PasswordHasher<User>>();
 
